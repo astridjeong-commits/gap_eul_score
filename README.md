@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/astridjeong-commits-gap-eul-score-badge.png)](https://mseep.ai/app/astridjeong-commits-gap-eul-score)
+
 # 갑을스코어 (Gap-Eul Score) 🔍⚖️
 
 > AI 기반 근로계약서 갑을관계 분석 플랫폼
